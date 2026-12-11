@@ -11,11 +11,11 @@
 import java.util.ArrayList;
 
 public class Mage extends Character {
-    float mana;
-    float exp;
-    int lvl;
-    ArrayList<Patient> patients = new ArrayList<Patient>();
-    Location location;
+    private float mana;
+    private float exp;
+    private int lvl;
+    private ArrayList<Patient> patients = new ArrayList<Patient>();
+    private Location location;
     
     public float getMana() {
         return mana;
@@ -31,6 +31,10 @@ public class Mage extends Character {
     
     public int getPatients() {
         return patients.size();
+    }
+    
+    public Patient getPatient(int i) {
+        return patients.get(i);
     }
     
     public Location getCurrentLocation () {
