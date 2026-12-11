@@ -7,7 +7,7 @@
  *
  * @author Asus
  */
-public class Character {
+public class Character implements Interactable {
     protected String name;
     protected char sex;
     protected int age;
@@ -44,5 +44,9 @@ public class Character {
         age = a;
         bal = b;
         hp = health;
+    }
+    
+    public void interact() {
+        //talk to character
     }
 }

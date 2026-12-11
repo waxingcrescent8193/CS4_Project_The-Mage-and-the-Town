@@ -10,7 +10,7 @@
 
 import java.util.ArrayList;
 
-public class Cauldron {
+public class Cauldron implements Purchasable {
     private String name;
     private Ingredient material;
     private Ingredient base;
@@ -49,5 +49,15 @@ public class Cauldron {
     
     public void determinePrice() {
         System.out.println("Adds the prices of all ingredients then averages it OR multiplies by some factor that depends on the quality ratio");
+    }
+    
+    public void buy(int q, float r, double bal) {
+        bal -= q*r;
+        //adds item to inventory
+    }
+    
+    public void sell(int q, float r, double bal) {
+        bal += q*r;
+        //removes item from inventory
     }
 }

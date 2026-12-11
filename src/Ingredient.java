@@ -7,7 +7,7 @@
  *
  * @author Asus
  */
-public class Ingredient {
+public class Ingredient implements Consumable, Purchasable {
     private String name;
     private float price;
     private Effect sideEffect;
@@ -41,4 +41,20 @@ public class Ingredient {
     public String getCategory() {
         return category;
     }
+    
+    public void consume(Character c) {
+        sideEffect.inflict(c);
+        // subtracts the item from inventory
+    }
+    
+    public void buy(int q, float r, double bal) {
+        bal -= q*r;
+        //adds item to inventory
+    }
+    
+    public void sell(int q, float r, double bal) {
+        bal += q*r;
+        //removes item from inventory
+    }
+
 }

@@ -7,7 +7,7 @@
  *
  * @author Asus
  */
-public class Quest {
+public class Quest implements Interactable {
     protected String questName;
     protected boolean active;
     protected boolean complete;
@@ -54,5 +54,9 @@ public class Quest {
     public void questCompleted() {
         complete = true;
         active = false;
+    }
+    
+    public void interact() {
+        //quest details will be displayed
     }
 }

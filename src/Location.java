@@ -10,7 +10,7 @@
 
 import java.util.ArrayList;
         
-public class Location {
+public class Location implements Interactable {
     private String name;
     private ArrayList<Location> areas = new ArrayList<Location>();  
     private ArrayList<Ingredient> loot = new ArrayList<Ingredient>();
@@ -37,5 +37,9 @@ public class Location {
     
     public void generateEncounter() {
         System.out.println("This function generates numbers in relation to various game encounters that may occur");
+    }
+    
+    public void interact() {
+        //player will be transported to the location
     }
 }
