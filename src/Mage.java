@@ -17,6 +17,14 @@ public class Mage extends Character {
     private ArrayList<Patient> patients = new ArrayList<Patient>();
     private Location location;
     
+    public Mage(String n, char s, int a, int health, Location currentLoc) {
+        super(n, s, a, 0.0, health);
+        mana = 0;
+        exp = 0;
+        lvl = 1;
+        location = currentLoc;
+    }
+    
     public float getMana() {
         return mana;
     }
@@ -39,14 +47,6 @@ public class Mage extends Character {
     
     public Location getCurrentLocation () {
         return location;
-    }
-    
-    public Mage(String n, char s, int a, double b, int health, float mp, float expPoints, int level, Location currentLoc) {
-        super(n, s, a, 0.0, health);
-        mana = mp;
-        exp = expPoints;
-        lvl = level;
-        location = currentLoc;
     }
     
     private void levelUp() {

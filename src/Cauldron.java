@@ -35,8 +35,12 @@ public class Cauldron implements Purchasable {
         return base;
     }
     
-    public Ingredient[] getContent() {
+    public Ingredient[] getContents() {
         return contents;
+    }
+    
+    public Ingredient getIngredient(int i) {
+        return contents[i];
     }
     
     public void synthesize(Potion target){
